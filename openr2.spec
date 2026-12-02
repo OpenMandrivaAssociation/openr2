@@ -8,7 +8,7 @@ Version:	1.3.3
 Release:	11
 License:	GPLv2
 Group:		System/Servers
-URL:		https://code.google.com/p/openr2/
+URL:		https://github.com/moises-silva/openr2
 Source0:	http://openr2.googlecode.com/files/openr2-%{version}.tar.gz
 BuildRequires:	libtool-base
 BuildRequires:	slibtool
